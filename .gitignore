@@ -1,0 +1,9 @@
+# Ignorar carpetas build de Flutter 
+enlatados_app/build/ 
+proyectoenlatados/build/ 
+enlatados_app/.dart_tool/ 
+proyectoenlatados/.dart_tool/ 
+enlatados_app/.flutter-plugins 
+proyectoenlatados/.flutter-plugins 
+enlatados_app/.flutter-plugins-dependencies 
+proyectoenlatados/.flutter-plugins-dependencies 
